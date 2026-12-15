@@ -2,6 +2,10 @@
 
 All notable changes to **DrZeroTrace SysInfo**.
 
+## 1.8.1 — 2026-12-15
+**Fixes**
+- Start with Windows now always launches the version you started last. Previously it kept pointing to the version it was set up with.
+
 ## 1.8.0 — 2026-12-15
 **Update check**
 - The app checks once a day whether a newer version is available here on GitHub
