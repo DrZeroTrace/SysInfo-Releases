@@ -2,6 +2,13 @@
 
 All notable changes to **DrZeroTrace SysInfo**.
 
+## 1.8.0 — 2026-12-15
+**Update check**
+- The app checks once a day whether a newer version is available here on GitHub
+- If so, a notice appears; click it to open the download page
+- Settings: turn the check off or check now; shows the installed version
+- Only the request to GitHub is sent, no data about your PC
+
 ## 1.7.0 — 2026-12-14
 **Recording charts**
 - New chart window for sensor recordings: open any recording and see it as time curves

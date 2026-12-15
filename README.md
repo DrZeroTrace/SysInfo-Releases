@@ -58,7 +58,7 @@ What's new: see the [changelog](CHANGELOG.md).
 ## Notes
 
 - Some laptops do not expose fan speeds or mainboard sensors. No software can show what the hardware does not report.
-- Settings, benchmark results and recordings stay on your PC. The app sends no data anywhere; the public IP is only looked up when you press the button.
+- Settings, benchmark results and recordings stay on your PC. The app sends no data about your PC anywhere. It only asks GitHub once a day for the latest version (can be turned off in the settings), and looks up the public IP only when you press the button.
 
 ## Third-party components
 
